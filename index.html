@@ -1,205 +1,25 @@
+<div class="upi-qr">
+    <h3>Scan & Pay</h3>
+    <img src="1000083816.jpg"
+         alt="RAGNAROK UPI QR Code">
+    <p>Scan QR Code and complete your payment</p>
+</div>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAGNAROK 16 ID | Gaming Store</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#090909;color:#fff;font-family:Arial,sans-serif}
-header{background:#111;padding:18px 14px;text-align:center;border-bottom:1px solid #b68a32}
-.logo{font-size:25px;font-weight:900;color:#e9bd5c;letter-spacing:1px}
-.tag{font-size:10px;color:#aaa;margin-top:6px;letter-spacing:3px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:12px}
-button{cursor:pointer}
-.currency button,.login,.nav button,.category button{
-background:#191919;color:#e9bd5c;border:1px solid #8e6a28;
-padding:9px 12px;border-radius:7px
+.upi-qr {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    color: #24152c;
 }
-.search{padding:0 12px 12px}
-.search input{width:100%;padding:13px;border-radius:8px;background:#171717;color:white;border:1px solid #76591f}
-.nav{display:flex;justify-content:space-around;background:#171717;padding:13px 3px;position:sticky;top:0;z-index:5}
-.nav button{border:0;background:transparent;font-weight:bold}
-.hero{margin:16px;padding:28px 15px;text-align:center;border:1px solid #a67b29;border-radius:13px;background:linear-gradient(140deg,#39280b,#111 65%)}
-.hero h1{font-size:27px;color:#f0c45d}
-.hero p{color:#ccc;margin:12px 0;font-size:13px}
-.gold{background:#d5a43c;color:#111;border:0;padding:12px 20px;border-radius:7px;font-weight:bold}
-.section{padding:18px 14px}
-.heading{color:#e9bd5c;text-align:center;font-size:21px;margin-bottom:16px}
-.category{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.category button{padding:17px;font-weight:bold}
-.products{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.product{background:#171717;border:1px solid #5c461d;border-radius:10px;padding:15px 9px;text-align:center}
-.product .symbol{font-size:29px;margin-bottom:10px}
-.product h3{font-size:14px;color:#edc15b}
-.product p{font-size:11px;color:#aaa;margin:9px 0}
-.product button{background:#c99b37;color:#111;border:0;border-radius:6px;padding:9px 12px;font-weight:bold}
-.panel{display:none;margin:12px;padding:18px;background:#171717;border:1px solid #8e6a28;border-radius:10px}
-.panel h3{color:#e9bd5c;margin-bottom:10px}
-.panel button{margin-top:10px}
-footer{text-align:center;color:#999;padding:25px 10px;border-top:1px solid #6e5120;font-size:12px}
-</style>
-</head>
-<body>
 
-<header>
- <div class="logo">♛ RAGNAROK 16 ID ♛</div>
- <div class="tag">PREMIUM GAMING STORE</div>
-</header>
-
-<div class="top">
- <div class="currency">
-  <button onclick="setCurrency('INR')">INR ₹</button>
-  <button onclick="setCurrency('USD')">USD $</button>
- </div>
- <button class="login" onclick="showPanel('login')">LOGIN</button>
-</div>
-
-<div class="search">
- <input id="search" placeholder="Search products..." oninput="searchProducts()">
-</div>
-
-<nav class="nav">
- <button onclick="go('home')">HOME</button>
- <button onclick="go('store')">STORE</button>
- <button onclick="showPanel('orders')">ORDERS</button>
- <button onclick="showPanel('support')">SUPPORT</button>
-</nav>
-
-<section class="hero" id="home">
- <h1>RAGNAROK 16 ID</h1>
- <p>YOUR DESTINATION FOR GAMING & DIGITAL PRODUCTS</p>
- <button class="gold" onclick="go('store')">EXPLORE STORE</button>
-</section>
-
-<section class="section">
- <h2 class="heading">⚡ FLASH SALE</h2>
- <div class="product">
-  <div class="symbol">🔥</div>
-  <h3>Special Offers</h3>
-  <p>Check our latest store offers</p>
-  <button onclick="go('store')">VIEW OFFERS</button>
- </div>
-</section>
-
-<section class="section" id="store">
- <h2 class="heading">🏆 BEST SELLERS</h2>
- <div class="category">
-  <button onclick="filter('BGMI')">BGMI</button>
-  <button onclick="filter('FREE FIRE')">FREE FIRE</button>
-  <button onclick="filter('ANDROID')">ANDROID</button>
-  <button onclick="filter('IOS')">iOS</button>
-  <button onclick="filter('ALL')">ALL PRODUCTS</button>
- </div>
-</section>
-
-<section class="section">
- <h2 class="heading">OUR PRODUCTS</h2>
- <div class="products" id="products">
-  <div class="product" data-category="BGMI">
-   <div class="symbol">🎮</div>
-   <h3>BGMI GAMING</h3>
-   <p>Authorized gaming services</p>
-   <button onclick="selectProduct('BGMI GAMING')">VIEW DETAILS</button>
-  </div>
-  <div class="product" data-category="FREE FIRE">
-   <div class="symbol">🔥</div>
-   <h3>FREE FIRE</h3>
-   <p>Authorized gaming services</p>
-   <button onclick="selectProduct('FREE FIRE')">VIEW DETAILS</button>
-  </div>
-  <div class="product" data-category="ANDROID">
-   <div class="symbol">📱</div>
-   <h3>ANDROID APPS</h3>
-   <p>Digital app services</p>
-   <button onclick="selectProduct('ANDROID APPS')">VIEW DETAILS</button>
-  </div>
-  <div class="product" data-category="IOS">
-   <div class="symbol">🍎</div>
-   <h3>iOS APPS</h3>
-   <p>Digital app services</p>
-   <button onclick="selectProduct('iOS APPS')">VIEW DETAILS</button>
-  </div>
-  <div class="product" data-category="DESIGN">
-   <div class="symbol">🎨</div>
-   <h3>GAMING LOGOS</h3>
-   <p>Custom digital designs</p>
-   <button onclick="selectProduct('GAMING LOGOS')">VIEW DETAILS</button>
-  </div>
-  <div class="product" data-category="DESIGN">
-   <div class="symbol">👑</div>
-   <h3>PREMIUM DESIGNS</h3>
-   <p>Custom graphics and artwork</p>
-   <button onclick="selectProduct('PREMIUM DESIGNS')">VIEW DETAILS</button>
-  </div>
- </div>
-</section>
-
-<div class="panel" id="login">
- <h3>LOGIN</h3>
- <p>Login feature will be connected later.</p>
- <button class="gold" onclick="closePanels()">CLOSE</button>
-</div>
-
-<div class="panel" id="orders">
- <h3>MY ORDERS</h3>
- <p>Your order history will appear here after the order system is connected.</p>
- <button class="gold" onclick="closePanels()">CLOSE</button>
-</div>
-
-<div class="panel" id="support">
- <h3>CUSTOMER SUPPORT</h3>
- <p>For help with store information, contact our support team.</p>
- <button class="gold" onclick="closePanels()">CLOSE</button>
-</div>
-
-<div class="panel" id="details">
- <h3 id="detailTitle">PRODUCT DETAILS</h3>
- <p>This is a demo product. Ordering will be enabled later.</p>
- <button class="gold" onclick="closePanels()">CLOSE</button>
-</div>
-
-<footer>
- <div>♛ RAGNAROK 16 ID ♛</div>
- <br>
- GAMING STORE
- <br><br>
- © 2026 RAGNAROK 16 ID
-</footer>
-
-<script>
-function go(id){
- closePanels();
- document.getElementById(id).scrollIntoView({behavior:'smooth'});
+.upi-qr img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    display: block;
+    margin: auto;
 }
-function showPanel(id){
- closePanels();
- document.getElementById(id).style.display='block';
- document.getElementById(id).scrollIntoView({behavior:'smooth'});
-}
-function closePanels(){
- document.querySelectorAll('.panel').forEach(p=>p.style.display='none');
-}
-function selectProduct(name){
- document.getElementById('detailTitle').textContent=name;
- showPanel('details');
-}
-function filter(category){
- document.querySelectorAll('.product').forEach(p=>{
-  p.style.display=(category==='ALL'||p.dataset.category===category)?'block':'none';
- });
-}
-function searchProducts(){
- let q=document.getElementById('search').value.toLowerCase();
- document.querySelectorAll('.product').forEach(p=>{
-  p.style.display=p.innerText.toLowerCase().includes(q)?'block':'none';
- });
-}
-function setCurrency(currency){
- alert('Selected currency: '+currency+' (Demo only)');
-}
-</script>
-</body>
-</html>
+ </style>
 
