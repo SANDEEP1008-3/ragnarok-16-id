@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAGNAROK 16 ID - Gaming Store</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px;
+  text-align: center;
+  background: #111;
+  border-bottom: 1px solid #b88a25;
+}
+
+.logo {
+  color: #e6b84a;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+header p {
+  color: #aaa;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  padding: 15px 5px;
+  background: #171717;
+  font-size: 13px;
+}
+
+nav a {
+  color: #e6b84a;
+  text-decoration: none;
+}
+
+.hero {
+  margin: 20px;
+  padding: 45px 15px;
+  text-align: center;
+  border: 1px solid #b88a25;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #29200d, #080808);
+}
+
+.hero h1 {
+  color: #f2c45b;
+  font-size: 28px;
+}
+
+.hero p {
+  color: #ddd;
+  margin: 12px 0;
+}
+
+.hero button {
+  background: #d6a638;
+  color: #111;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+.section-title {
+  text-align: center;
+  color: #e6b84a;
+  margin: 30px 0 18px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  padding: 15px;
+}
+
+.product {
+  background: #171717;
+  border: 1px solid #55421b;
+  border-radius: 12px;
+  padding: 18px 10px;
+  text-align: center;
+}
+
+.product h3 {
+  color: #f2c45b;
+  margin-bottom: 8px;
+}
+
+.product p {
+  color: #bbb;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.product button {
+  background: #d6a638;
+  border: none;
+  padding: 9px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 10px;
+  color: #999;
+  font-size: 12px;
+  border-top: 1px solid #55421b;
+  margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">♛ RAGNAROK 16 ID ♛</div>
+  <p>PREMIUM GAMING STORE</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#products">Products</a>
+  <a href="#support">Support</a>
+</nav>
+
+<section class="hero">
+  <h1>WELCOME TO RAGNAROK</h1>
+  <p>Your Gaming Store Experience</p>
+  <button onclick="document.getElementById('products').scrollIntoView()">
+    EXPLORE STORE
+  </button>
+</section>
+
+<h2 class="section-title" id="products">OUR PRODUCTS</h2>
+
+<section class="products">
+
+  <div class="product">
+    <h3>Gaming Designs</h3>
+    <p>Digital gaming graphics</p>
+    <button onclick="alert('Demo product selected')">
+      View Product
+    </button>
+  </div>
+
+  <div class="product">
+    <h3>Custom Logos</h3>
+    <p>Custom gaming logo designs</p>
+    <button onclick="alert('Demo product selected')">
+      View Product
+    </button>
+  </div>
+
+  <div class="product">
+    <h3>Digital Services</h3>
+    <p>Authorized digital services</p>
+    <button onclick="alert('Demo product selected')">
+      View Product
+    </button>
+  </div>
+
+  <div class="product">
+    <h3>Coming Soon</h3>
+    <p>More products coming soon</p>
+    <button onclick="alert('Coming soon')">
+      Explore
+    </button>
+  </div>
+
+</section>
+
+<footer id="support">
+  © 2026 RAGNAROK 16 ID
+  <br><br>
+  GAMING STORE | DEMO WEBSITE
+</footer>
+
+</body>
+</html>
