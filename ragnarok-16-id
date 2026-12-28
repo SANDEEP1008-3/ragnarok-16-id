@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10091c">
+<title>RAGNAROK 16 ID | Gaming Store</title>
+<style>
+:root{--bg:#0b0812;--panel:#171020;--panel2:#21152e;--gold:#e2b548;--purple:#a855f7;--muted:#b9afc2;--line:#493254}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font-family:Arial,sans-serif;padding-bottom:82px}
+header{position:sticky;top:0;z-index:5;background:#170d22;border-bottom:1px solid var(--line);padding:10px 12px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:900;color:#f2cf75;font-size:18px}.logo{width:38px;height:38px;border:2px solid var(--gold);border-radius:10px;display:grid;place-items:center;color:#d8a4ff;font-size:22px}
+.top{display:flex;gap:8px;align-items:center;margin-top:10px}.search{flex:1;min-width:0;background:#fff;color:#222;border:0;border-radius:10px;padding:12px;font-size:14px}.pill{border:1px solid var(--gold);border-radius:9px;background:#2a1b32;color:#f5d27a;padding:10px 11px;font-weight:bold}
+nav{display:flex;justify-content:space-around;gap:4px;padding:10px 3px;background:#160d20}nav button{border:0;background:transparent;color:#d6cadd;font-weight:bold;font-size:12px;padding:7px 4px}nav button.active{color:#ffc65c}
+.notice{margin:10px 12px;background:#26162c;border:1px solid #6a3a6f;border-radius:8px;padding:9px;text-align:center;color:#ffd76e;font-size:12px}
+main{max-width:760px;margin:auto}.hero{margin:12px;border:1px solid #71448a;border-radius:15px;padding:22px 14px;text-align:center;background:radial-gradient(circle at top,#4b1d71,#170d23 68%);box-shadow:0 0 22px #5d238b55}.hero h1{margin:0;font-size:26px}.hero p{color:#e4c5ff}.cta{background:linear-gradient(90deg,#d5a63a,#f0c85c);border:0;border-radius:10px;padding:12px 18px;font-weight:900;color:#1a1020;cursor:pointer}
+.section{padding:4px 12px 14px}.heading{display:flex;justify-content:space-between;align-items:center;margin:10px 0}.heading h2{font-size:17px;margin:0;color:#f3cf77}.muted{color:var(--muted);font-size:12px;line-height:1.5}
+.ucgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.uc{background:#191121;border:1px solid #654078;border-radius:12px;padding:13px}.uc strong{display:block;font-size:17px}.uc .price{display:block;margin:7px 0 10px;font-size:18px;color:#f4c65d;font-weight:900}.buy{width:100%;border:0;border-radius:8px;background:var(--gold);padding:10px;font-weight:900;color:#1b1020;cursor:pointer}
+.panel{background:#171020;border:1px solid var(--line);border-radius:12px;padding:15px;margin:12px}.field{width:100%;padding:12px;border:1px solid #574166;border-radius:8px;background:#0e0a14;color:white;margin:6px 0 12px}.hidden{display:none!important}.actionrow{display:flex;gap:8px;flex-wrap:wrap}.secondary{background:#30213b;color:#f3d5ff;border:1px solid #8052a0;border-radius:9px;padding:10px 12px;font-weight:bold;cursor:pointer}
+.bottom{position:fixed;bottom:0;left:0;right:0;z-index:8;background:#171020;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 3px calc(8px + env(safe-area-inset-bottom))}.bottom button{background:none;border:0;color:#c8bdcf;font-size:11px;font-weight:bold}.bottom span{display:block;font-size:20px;margin-bottom:2px}.bottom .active{color:#f2bd4f}
+.modalback{position:fixed;inset:0;background:#000c;display:none;align-items:center;justify-content:center;padding:16px;z-index:20;overflow:auto}.modal{width:100%;max-width:430px;max-height:92vh;overflow:auto;background:#fff;color:#21152a;border-radius:18px;padding:20px}.modal h2{margin:0 0 8px;color:#8a2bb1}.modal p{color:#55475e;font-size:14px;line-height:1.45}.modal label{font-size:14px;font-weight:bold}.close{float:right;border:0;background:#eee;border-radius:50%;padding:7px 11px;cursor:pointer}
+.qrwrap{background:#f8f5fa;border:1px dashed #9677a7;border-radius:12px;padding:12px;text-align:center;margin:12px 0;color:#281b30}.qrwrap img{display:block;max-width:100%;width:min(300px,100%);max-height:300px;object-fit:contain;margin:0 auto 8px}.qrplaceholder{width:220px;height:220px;max-width:100%;margin:0 auto 8px;border:2px dashed #9879a8;border-radius:10px;display:grid;place-items:center;color:#725c7d;font-weight:bold}
+.order{border:1px solid var(--line);border-radius:10px;padding:12px;margin:9px 0;background:#120d19}.status{color:#ffd36b;font-weight:bold}.note{font-size:12px;color:#65566b}.filelabel{display:inline-block;background:#30213b;color:#fff;border-radius:8px;padding:10px 12px;cursor:pointer;font-size:13px}
+@media(min-width:650px){.ucgrid{grid-template-columns:repeat(3,1fr)}}
+</style></head>
+<body>
+<header>
+ <div class="brand"><div class="logo">R</div><div>RAGNAROK 16 ID <small style="display:block;color:#b9aebe;font-size:10px;letter-spacing:2px">GAMING STORE</small></div></div>
+ <div class="top"><input id="search" class="search" placeholder="Search UC packages..." oninput="searchItems()"><button class="pill" onclick="showPage('orders')">Orders</button><button class="pill" id="accountBtn" onclick="showPage('account')">Register / Login</button></div>
+</header>
+<nav><button class="active" onclick="showPage('home',this)">⌂ Home</button><button onclick="showPage('store',this)">▣ Store</button><button onclick="showPage('orders',this)">◷ Orders</button><button onclick="support()">♧ Support</button></nav>
+<div class="notice">🇮🇳 UPI payment • Orders are completed only after RAGNAROK Admin verification</div>
+<main>
+<section id="home"><div class="hero"><h1>RAGNAROK STORE</h1><p>BGMI • UC PACKS • GAMING DIGITAL STORE</p><button class="cta" onclick="showPage('store')">EXPLORE STORE</button></div><div class="section"><div class="heading"><h2>⚡ UC PACKAGES</h2><span class="muted">Price list</span></div><div class="ucgrid" id="ucHome"></div></div></section>
+<section id="store" class="hidden"><div class="section"><div class="heading"><h2>BGMI UC PACKAGES</h2><span class="muted">Choose a package</span></div><div class="ucgrid" id="ucStore"></div></div></section>
+<section id="account" class="hidden">
+ <div class="panel" id="authPanel"><h2>Customer Account</h2><p class="muted">Register first to create your demo account, then log in to place orders.</p>
+ <div class="actionrow"><button class="secondary" onclick="authMode('register')">Register</button><button class="secondary" onclick="authMode('login')">Login</button></div>
+ <div id="registerBox"><h3>Create account</h3><label>Name</label><input id="regName" class="field" placeholder="Your name"><label>Mobile number</label><input id="regPhone" class="field" inputmode="numeric" placeholder="10-digit mobile number"><label>Password</label><input id="regPass" class="field" type="password" placeholder="Create password"><button class="cta" style="width:100%" onclick="register()">Create Account</button></div>
+ <div id="loginBox" class="hidden"><h3>Login</h3><label>Mobile number</label><input id="loginPhone" class="field" inputmode="numeric" placeholder="Registered mobile number"><label>Password</label><input id="loginPass" class="field" type="password" placeholder="Password"><button class="cta" style="width:100%" onclick="login()">Login</button></div>
+ </div>
+ <div class="panel hidden" id="loggedPanel"><h2 id="welcome"></h2><p class="muted">Your demo account is active on this browser.</p><button class="secondary" onclick="logout()">Logout</button></div>
+</section>
+<section id="orders" class="hidden"><div class="panel"><h2>My Orders</h2><div id="orderList" class="muted">Login to view your order history.</div></div></section>
+<section id="payment" class="hidden"><div class="panel"><h2 style="color:#f3cf77">Complete Your Payment</h2><div id="paymentSummary"></div><div class="qrwrap" id="qrDisplay"></div>
+ <p><b>Payment steps</b></p><ol><li>Scan the UPI QR code using your UPI app.</li><li>Pay the exact amount shown above. Verify the payee name in your UPI app.</li><li>Take a screenshot of successful payment.</li><li>Send the screenshot and your Order ID to Telegram Customer Support.</li></ol>
+ <p><b>Telegram Customer Support:</b> @RAGNAROK_16_ID</p><button class="cta" style="width:100%;margin:8px 0" id="paidBtn" onclick="requestPaymentConfirmation()">I have paid — request order confirmation</button><div class="actionrow"><button class="cta" onclick="support()">Contact Telegram Support</button><button class="secondary" onclick="showPage('orders')">My Orders</button></div>
+ <p class="note">Your order remains pending until the admin checks the payment screenshot and approves it. This demo does not verify payments automatically.</p>
+ </div></section>
+</main>
+<div class="bottom"><button class="active" onclick="showPage('home',this)"><span>⌂</span>Home</button><button onclick="showPage('store',this)"><span>▣</span>Store</button><button onclick="showPage('orders',this)"><span>◷</span>Orders</button><button onclick="support()"><span>♧</span>Support</button></div>
+<div class="modalback" id="modal"><div class="modal"><button class="close" onclick="closeModal()">✕</button><h2 id="modalTitle">Order Request</h2><p id="modalPlan"></p><div id="orderForm"><label>BGMI Player UID</label><input id="uid" class="field" placeholder="Enter your BGMI UID"><label>Telegram Customer ID / username</label><input id="tg" class="field" placeholder="@username or Telegram ID"><button class="cta" style="width:100%" onclick="submitOrder()">Continue to Payment</button><p class="note">You must register and log in before placing an order.</p></div></div></div>
+<script>
+const plans=[["8,100 UC","₹1,400"],["18,000 UC","₹2,600"],["50,000 UC","₹3,000"],["1,00,000 UC","₹5,000"],["2,00,000 UC","₹9,000"],["4,00,000 UC","₹14,000"]];
+const $ = id => document.getElementById(id);
+const KEY='ragnarok16_demo_v2';
+let data;
+try { data=JSON.parse(localStorage.getItem(KEY)||'{}'); } catch(e) { data={}; }
+data.users=data.users||{}; data.orders=data.orders||[]; data.current=data.current||null; data.qr=data.qr||'';
+let selected=null;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data));}catch(e){alert('Browser storage is full. Please use a smaller QR image.');}}
+function planCard(p){return `<div class="uc"><strong>💎 ${p[0]}</strong><span class="price">${p[1]}</span><button class="buy" onclick="buy('${p[0]}','${p[1]}')">BUY NOW</button></div>`;}
+$('ucHome').innerHTML=plans.map(planCard).join(''); $('ucStore').innerHTML=plans.map(planCard).join('');
+function showPage(id,el){['home','store','orders','account','payment'].forEach(x=>$(x).classList.toggle('hidden',x!==id));document.querySelectorAll('nav button,.bottom button').forEach(b=>b.classList.remove('active'));if(el)el.classList.add('active');if(id==='orders')renderOrders();if(id==='account')renderAccount();window.scrollTo(0,0);}
+function authMode(m){$('registerBox').classList.toggle('hidden',m!=='register');$('loginBox').classList.toggle('hidden',m!=='login');}
+function register(){
+ const n=$('regName').value.trim(), p=$('regPhone').value.replace(/\s+/g,''), pw=$('regPass').value;
+ if(!n){alert('Please enter your name.');$('regName').focus();return;}
+ if(!/^\d{10}$/.test(p)){alert('Please enter a valid 10-digit mobile number.');$('regPhone').focus();return;}
+ if(pw.length<4){alert('Password must contain at least 4 characters.');$('regPass').focus();return;}
+ if(data.users[p]){alert('This mobile number is already registered. Please login.');authMode('login');$('loginPhone').value=p;return;}
+ data.users[p]={name:n,password:pw};data.current=p;save();alert('Registration successful! Your account has been created.');renderAccount();showPage('store');
+}
+function login(){const p=$('loginPhone').value.replace(/\s+/g,''),pw=$('loginPass').value;if(!data.users[p]||data.users[p].password!==pw){alert('Mobile number or password is incorrect.');return;}data.current=p;save();alert('Login successful!');renderAccount();showPage('store');}
+function logout(){data.current=null;save();renderAccount();showPage('home');}
+function renderAccount(){const on=!!(data.current&&data.users[data.current]);$('authPanel').classList.toggle('hidden',on);$('loggedPanel').classList.toggle('hidden',!on);$('accountBtn').textContent=on?'My Account':'Register / Login';if(on)$('welcome').textContent='Welcome, '+data.users[data.current].name;}
+function buy(name,price){if(!data.current){alert('Please Register or Login before ordering.');showPage('account');authMode('register');return;}selected={name,price};$('modalTitle').textContent='Order '+name;$('modalPlan').textContent='Selected package: '+name+' — '+price;$('uid').value='';$('tg').value='';$('modal').style.display='flex';}
+function closeModal(){$('modal').style.display='none';}
+function submitOrder(){if(!selected){alert('Please select a package again.');return;}const u=$('uid').value.trim(),t=$('tg').value.trim();if(!u){alert('Please enter your BGMI Player UID.');$('uid').focus();return;}if(!t){alert('Please enter your Telegram Customer ID or username.');$('tg').focus();return;}const order={id:'RAG'+Date.now().toString().slice(-8),phone:data.current,name:selected.name,price:selected.price,uid:u,tg:t,status:'Awaiting admin verification',date:new Date().toLocaleString()};data.orders.unshift(order);save();closeModal();renderPayment(order);showPage('payment');}
+function renderPayment(o){$('paymentSummary').innerHTML='<p><b>Package:</b> '+o.name+'<br><b>Amount:</b> '+o.price+'<br><b>Order ID:</b> '+o.id+'</p>';const q=$('qrDisplay');if(data.qr){q.innerHTML='<img src="'+data.qr+'" alt="UPI payment QR"><b>Scan & Pay '+o.price+'</b><p class="note">Verify the payee name and amount in your UPI app before paying.</p>';}else{q.innerHTML='<div class="qrplaceholder">UPI QR NOT ADDED</div><b>Store owner: add the official QR image</b><p class="note">Choose the official QR image here once; it will be saved in this browser.</p><label class="filelabel">Choose UPI QR image<input type="file" accept="image/*" hidden onchange="saveQR(event)"></label>';}}
+function saveQR(e){const f=e.target.files&&e.target.files[0];if(!f)return;if(!f.type.startsWith('image/')){alert('Please select an image file.');return;}if(f.size>1000000){alert('Please choose an image smaller than 1 MB.');return;}const r=new FileReader();r.onload=()=>{data.qr=r.result;save();const order=data.orders.find(x=>x.phone===data.current);if(order)renderPayment(order);};r.onerror=()=>alert('Could not read this image. Please try again.');r.readAsDataURL(f);}
+function requestPaymentConfirmation(){const o=data.orders.find(x=>x.phone===data.current&&x.status!=='Payment confirmation requested');if(!o){alert('No pending order found.');return;}o.status='Payment confirmation requested';save();const msg='Payment confirmation request%0AOrder ID: '+encodeURIComponent(o.id)+'%0APackage: '+encodeURIComponent(o.name)+'%0AAmount: '+encodeURIComponent(o.price)+'%0ABGMI UID: '+encodeURIComponent(o.uid)+'%0ATelegram Customer: '+encodeURIComponent(o.tg)+'%0APlease verify my payment.';window.open('https://t.me/RAGNAROK_16_ID?text='+msg,'_blank');alert('Telegram support opened. Send your payment screenshot there. Order is still pending admin verification.');}
+function renderOrders(){const list=$('orderList');if(!data.current){list.textContent='Please register or log in to view your orders.';return;}const a=data.orders.filter(o=>o.phone===data.current);list.innerHTML=a.length?a.map(o=>`<div class="order"><b>${o.name}</b> — ${o.price}<br><span class="note">Order ID: ${o.id} • ${o.date}</span><br>BGMI UID: ${o.uid}<br>Telegram: ${o.tg}<br><span class="status">${o.status}</span></div>`).join(''):'No orders yet. Choose a UC package to begin.';}
+function searchItems(){const q=$('search').value.toLowerCase();showPage('store');document.querySelectorAll('#ucStore .uc').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none');}
+function support(){window.open('https://t.me/RAGNAROK_16_ID','_blank');}
+renderAccount();authMode('register');
+</script></body></html>
